@@ -1,0 +1,345 @@
+/* ============================================================
+   Meigas da rúa – Contract management plugin styles
+   ============================================================ */
+
+/* Wrapper */
+.meigas-contratos-wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+.meigas-contratos-wrap h2 {
+    font-size: 1.75rem;
+    color: #174a7c;
+    margin-bottom: 8px;
+}
+
+.meigas-contratos-wrap h3 {
+    font-size: 1.25rem;
+    color: #174a7c;
+    margin-bottom: 12px;
+}
+
+.meigas-intro {
+    color: #555;
+    margin-bottom: 24px;
+}
+
+/* Alerts */
+.meigas-alert {
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.meigas-alert-success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.meigas-alert-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.meigas-alert-warning {
+    background: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+}
+
+.meigas-alert-info {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+/* Fieldsets */
+.meigas-fieldset {
+    border: 1px solid #d0d8e4;
+    border-radius: 6px;
+    padding: 20px 20px 12px;
+    margin-bottom: 24px;
+    background: #f8faff;
+}
+
+.meigas-fieldset legend {
+    font-weight: 600;
+    color: #174a7c;
+    padding: 0 6px;
+    font-size: 1rem;
+}
+
+/* Form fields */
+.meigas-field {
+    margin-bottom: 14px;
+}
+
+.meigas-field label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.meigas-field input[type="text"],
+.meigas-field input[type="tel"],
+.meigas-field input[type="email"],
+.meigas-field select {
+    width: 100%;
+    max-width: 480px;
+    padding: 8px 12px;
+    border: 1px solid #bcc5d3;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.meigas-field input:focus,
+.meigas-field select:focus {
+    outline: none;
+    border-color: #174a7c;
+    box-shadow: 0 0 0 3px rgba(23, 74, 124, 0.15);
+}
+
+/* Radio buttons */
+.meigas-radio {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.meigas-radio input[type="radio"] {
+    accent-color: #174a7c;
+    width: 16px;
+    height: 16px;
+}
+
+/* Checkboxes */
+.meigas-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.meigas-checkbox input[type="checkbox"] {
+    accent-color: #174a7c;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Legal clauses */
+.meigas-clauses {
+    background: #fff;
+    border: 1px solid #d0d8e4;
+    border-radius: 4px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    font-size: 0.88rem;
+    color: #444;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+.meigas-clauses p {
+    margin: 0 0 10px;
+}
+
+.meigas-clauses p:last-child {
+    margin-bottom: 0;
+}
+
+/* FNMT signature area */
+.meigas-fnmt-info {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 16px;
+}
+
+.meigas-fnmt-info a {
+    color: #174a7c;
+}
+
+.meigas-signature-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.meigas-sig-status {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    background: #e9ecf2;
+    color: #444;
+    min-width: 200px;
+}
+
+.meigas-sig-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.meigas-sig-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.meigas-sig-error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.meigas-sig-info {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+/* Buttons */
+.meigas-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+.meigas-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.meigas-btn-primary {
+    background: #174a7c;
+    color: #fff;
+}
+
+.meigas-btn-primary:hover:not(:disabled) {
+    background: #0f3459;
+    color: #fff;
+}
+
+.meigas-btn-secondary {
+    background: #e9ecf2;
+    color: #174a7c;
+    border: 1px solid #bcc5d3;
+}
+
+.meigas-btn-secondary:hover:not(:disabled) {
+    background: #d8deeb;
+}
+
+.meigas-btn-success {
+    background: #28a745;
+    color: #fff;
+}
+
+.meigas-btn-success:hover:not(:disabled) {
+    background: #1e7e34;
+    color: #fff;
+}
+
+/* Actions row */
+.meigas-actions {
+    margin-top: 10px;
+    padding-top: 20px;
+    border-top: 1px solid #d0d8e4;
+}
+
+/* Download confirmation section */
+.meigas-download-section {
+    margin-top: 30px;
+    padding: 24px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.meigas-download-section h3 {
+    color: #155724;
+    margin-top: 0;
+}
+
+.meigas-download-section p {
+    color: #155724;
+}
+
+/* Admin page */
+.meigas-admin-page .meigas-admin-section {
+    margin-bottom: 40px;
+    padding: 24px;
+    border: 1px solid #d0d8e4;
+    border-radius: 6px;
+    background: #f8faff;
+}
+
+/* Table */
+.meigas-table-scroll {
+    overflow-x: auto;
+}
+
+.meigas-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.meigas-table th {
+    background: #174a7c;
+    color: #fff;
+    padding: 10px 14px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.meigas-table td {
+    padding: 9px 14px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+}
+
+.meigas-table tbody tr:hover {
+    background: #f0f5ff;
+}
+
+.meigas-table a {
+    color: #174a7c;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .meigas-signature-area {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .meigas-field input[type="text"],
+    .meigas-field input[type="tel"] {
+        max-width: 100%;
+    }
+}
